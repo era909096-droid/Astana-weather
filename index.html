@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Погода в Астане</title>
+    <style>
+        body { font-family: Arial, sans-serif; background-color: #f0f2f5; color: #333; margin: 0; }
+        .container { max-width: 800px; margin: 0 auto; padding: 20px; }
+        .card { background: white; border-radius: 10px; padding: 20px; margin-bottom: 20px; box-shadow: 0 2px 6px rgba(0,0,0,0.08); }
+        h1, h2 { color: #2c3e50; margin-top: 0; }
+        .current-header { display: flex; align-items: center; gap: 15px; }
+        .current-temp { font-size: 3em; font-weight: bold; }
+        .details { display: flex; flex-wrap: wrap; gap: 15px; margin-top: 15px; color: #555; }
+        .forecast-item { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 10px 0; border-bottom: 1px solid #eee; }
+        .forecast-item:last-child { border-bottom: none; }
+        .day { min-width: 110px; }
+        .desc { display: flex; align-items: center; gap: 8px; flex: 1; }
+        .desc img { width: 32px; height: 32px; }
+        .temps { text-align: right; white-space: nowrap; }
+        .min { color: #3b82f6; }
+        .max { color: #dc2626; }
+        .wind { color: #666; font-size: 0.9em; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Погода в Астане</h1>
+        
+        <div class="card">
+            <h2>Сейчас</h2>
+            <div class="current-header">
+                <img src="https://openweathermap.org/img/wn/01n@2x.png" alt="Ясно">
+                <div class="current-temp">-14°C</div>
+            </div>
+            <p>Ясно</p>
+            <div class="details">
+                <span>Ощущается как: <strong>-19°C</strong></span>
+                <span>Влажность: <strong>85%</strong></span>
+                <span>Давление: <strong>771 мм рт. ст.</strong></span>
+                <span>Ветер: <strong>2 м/с</strong></span>
+            </div>
+        </div>
+
+        <div class="card">
+            <h2>Прогноз по дням</h2>
+            
+            <div class="forecast-item">
+                <span class="day"><strong>01.12 (Tue)</strong></span>
+                <span class="desc">
+                    <img src="https://openweathermap.org/img/wn/01n.png" alt="">
+                    Ясно
+                </span>
+                <span class="temps">
+                    <span class="min">мин -14°C</span> /
+                    <span class="max"><strong>макс -9°C</strong></span>
+                    <span class="wind">· ветер до 2.52 м/с</span>
+                </span>
+            </div>
+            
+            <div class="forecast-item">
+                <span class="day"><strong>02.12 (Wed)</strong></span>
+                <span class="desc">
+                    <img src="https://openweathermap.org/img/wn/04n.png" alt="">
+                    Пасмурно
+                </span>
+                <span class="temps">
+                    <span class="min">мин -13°C</span> /
+                    <span class="max"><strong>макс -8°C</strong></span>
+                    <span class="wind">· ветер до 3.92 м/с</span>
+                </span>
+            </div>
+            
+            <div class="forecast-item">
+                <span class="day"><strong>03.12 (Thu)</strong></span>
+                <span class="desc">
+                    <img src="https://openweathermap.org/img/wn/02n.png" alt="">
+                    Небольшая облачность
+                </span>
+                <span class="temps">
+                    <span class="min">мин -17°C</span> /
+                    <span class="max"><strong>макс -12°C</strong></span>
+                    <span class="wind">· ветер до 3.04 м/с</span>
+                </span>
+            </div>
+            
+            <div class="forecast-item">
+                <span class="day"><strong>04.12 (Fri)</strong></span>
+                <span class="desc">
+                    <img src="https://openweathermap.org/img/wn/04n.png" alt="">
+                    Облачно с прояснениями
+                </span>
+                <span class="temps">
+                    <span class="min">мин -19°C</span> /
+                    <span class="max"><strong>макс -14°C</strong></span>
+                    <span class="wind">· ветер до 1.24 м/с</span>
+                </span>
+            </div>
+            
+            <div class="forecast-item">
+                <span class="day"><strong>05.12 (Sat)</strong></span>
+                <span class="desc">
+                    <img src="https://openweathermap.org/img/wn/01n.png" alt="">
+                    Ясно
+                </span>
+                <span class="temps">
+                    <span class="min">мин -19°C</span> /
+                    <span class="max"><strong>макс -13°C</strong></span>
+                    <span class="wind">· ветер до 3.25 м/с</span>
+                </span>
+            </div>
+            
+            <div class="forecast-item">
+                <span class="day"><strong>06.12 (Sun)</strong></span>
+                <span class="desc">
+                    <img src="https://openweathermap.org/img/wn/04d.png" alt="">
+                    Пасмурно
+                </span>
+                <span class="temps">
+                    <span class="min">мин -17°C</span> /
+                    <span class="max"><strong>макс -12°C</strong></span>
+                    <span class="wind">· ветер до 4.03 м/с</span>
+                </span>
+            </div>
+            
+        </div>
+    </div>
+</body>
+</html>
